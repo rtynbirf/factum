@@ -35,7 +35,7 @@ jobs:
           NEED=$(python3 -c "import json; print(json.load(open('pulse.json'))['resuscitation_needed'])")
           if [ "$NEED" = "True" ]; then
             echo "ДЕФИБРИЛЛЯЦИЯ: тишина сверх 12.5 ч — запускаю factum-heartbeat"
-            gh workflow run factum-heartbeat.yml --repo rtynbirf/factum
+            gh workflow run factum.yml --repo rtynbirf/factum
           else
             echo "дефибрилляция не требуется (пульс в норме)"
           fi
