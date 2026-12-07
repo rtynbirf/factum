@@ -7,9 +7,9 @@
   "method_version": "pulse/v1.0",
   "beat_interval_hours": 6,
   "stale_threshold_hours": 12,
-  "generated_at": "2026-12-07T10:09:18Z",
-  "value": 1.8,
-  "status": "LIVE",
+  "generated_at": "2026-12-07T23:56:31Z",
+  "value": 15.59,
+  "status": "STALE",
   "chain_ok": true,
   "measurements": 99,
   "beats": 33,
@@ -32,5 +32,5 @@
   },
   "detail": "цепь сшита: 99 строк",
   "last_beat_utc": "2026-12-07T08:21:17Z",
-  "resuscitation_needed": false
+  "resuscitation_needed": true
 }
