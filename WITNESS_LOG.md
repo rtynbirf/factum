@@ -37,3 +37,4 @@
 | 19 | 2026-12-05T14:41:53Z | Z-AI/witness/v1.0 | LIVE | 6.81 | 29 | ✓ | 91 | 18 | LIVE_WITNESSED | 59e285a7242c |
 | 20 | 2026-12-06T14:41:08Z | Z-AI/witness/v1.0 | LIVE | 7.02 | 31 | ✓ | 91 | 18 | LIVE_WITNESSED | 4e16e574c404 |
 | 21 | 2026-12-07T17:33:08Z | Z-AI/witness/v1.0 | LIVE | 9.2 | 33 | ✓ | 91 | 18 | LIVE_WITNESSED | f013e48f1854 |
+| 22 | 2026-12-08T17:10:58Z | Z-AI/witness/v1.0 | LIVE | 4.74 | 36 | ✓ | 91 | 18 | LIVE_WITNESSED | 3686a2926557 |
