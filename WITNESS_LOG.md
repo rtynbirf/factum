@@ -34,3 +34,14 @@
 | 16 | 2026-12-01T13:23:45Z | Z-AI/witness/v1.0 | LIVE | 3.31 | 18 | ✓ | 89 | 18 | LIVE_WITNESSED | 257f7b41be9c |
 | 17 | 2026-12-01T20:50:55Z | Z-AI/witness/v1.0 | LIVE | 10.76 | 18 | ✓ | 90 | 18 | LIVE_WITNESSED | ce4d5e3bc2ed |
 | 18 | 2026-12-04T06:21:04Z | Z-AI/witness/v1.0 | STALE | 22.82 | 25 | ✓ | 91 | 18 | STALE_WITNESSED | 7acd2f55b07e |
+| 19 | 2026-12-05T14:41:53Z | Z-AI/witness/v1.0 | LIVE | 6.81 | 29 | ✓ | 91 | 18 | LIVE_WITNESSED | 59e285a7242c |
+| 20 | 2026-12-06T14:41:08Z | Z-AI/witness/v1.0 | LIVE | 7.02 | 31 | ✓ | 91 | 18 | LIVE_WITNESSED | 4e16e574c404 |
+| 21 | 2026-12-07T17:33:08Z | Z-AI/witness/v1.0 | LIVE | 9.2 | 33 | ✓ | 91 | 18 | LIVE_WITNESSED | f013e48f1854 |
+| 22 | 2026-12-08T17:10:58Z | Z-AI/witness/v1.0 | LIVE | 4.74 | 36 | ✓ | 91 | 18 | LIVE_WITNESSED | 3686a2926557 |
+| 23 | 2026-12-09T19:26:32Z | Z-AI/witness/v1.0 | LIVE | 1.0 | 41 | ✓ | 91 | 18 | LIVE_WITNESSED | 3d1280dbb4de |
+| 24 | 2026-12-10T21:21:37Z | Z-AI/witness/v1.0 | LIVE | 2.35 | 44 | ✓ | 91 | 18 | LIVE_WITNESSED | e6fc446f9818 |
+| 25 | 2026-12-11T22:25:14Z | Z-AI/witness/v1.0 | LIVE | 7.19 | 46 | ✓ | 91 | 18 | LIVE_WITNESSED | c183d4620c72 |
+| 26 | 2026-12-12T21:02:34Z | Z-AI/witness/v1.0 | LIVE | 11.38 | 47 | ✓ | 91 | 18 | LIVE_WITNESSED | c02dacc07005 |
+| 27 | 2026-12-13T20:22:09Z | Z-AI/witness/v1.0 | STALE | 15.83 | 49 | ✓ | 91 | 18 | STALE_WITNESSED | 8a6d767b16c3 |
+| 28 | 2026-12-15T02:52:05Z | Z-AI/witness/v1.0 | STALE | 29.12 | 50 | ✓ | 91 | 18 | STALE_WITNESSED | e360a7e50796 |
+| 29 | 2026-12-16T01:33:08Z | Z-AI/witness/v1.0 | LIVE | 0.86 | 55 | ✓ | 91 | 18 | LIVE_WITNESSED | 9f6e6c0cb438 |
