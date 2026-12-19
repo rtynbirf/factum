@@ -172,7 +172,7 @@ Z.ai пропустил собственные audit-claims. Инструмен�
 
 ## КАНОН ПРОВЕРКИ CLAIMS — ОБЯЗАТЕЛЬНО для всех агентов
 
-**Мандат Хозяина 2026-11-16.** Полная процедура — в [`docs/КАНОН-ПРОВЕРКИ-CLAIMS.md`](docs/КАНОН-ПРОВЕРКИ-CLAIMS.md).
+**Мандат Хозяина 2026-11-16.** Полная процедура — в [`docs/КАНОН-ПРОВЕРКИ-CLAIMS.md`](https://github.com/rtynbirf/.github/blob/main/docs/КАНОН-ПРОВЕРКИ-CLAIMS.md).
 
 ### Правило (исполнимое, не декларативное)
 
@@ -258,7 +258,7 @@ python .github/scripts/recursive_verify_loop.py
 
 **RVL — не копия мирового тренда.** LLM self-verification (NeurIPS 2026) проверяет reasoning. RVL проверяет verification rules + evidence format. Рост из нашей комбинации: КАНОН + храповик + Step 0 + fuzz + meta-audit.
 
-Документация: [`docs/RVL-RECURSIVE-VERIFICATION-LOOP.md`](docs/RVL-RECURSIVE-VERIFICATION-LOOP.md)
+Документация: [`docs/RVL-RECURSIVE-VERIFICATION-LOOP.md`](https://github.com/rtynbirf/.github/blob/main/docs/RVL-RECURSIVE-VERIFICATION-LOOP.md)
 
 
 ---
@@ -277,8 +277,8 @@ python .github/scripts/recursive_verify_loop.py
 
 **После каждой сессии — обнови свой ATP:** добавь session, обнови trust_score, обнови RVL status.
 
-Документация: [`docs/ATP-AGENT-TRUST-PASSPORT.md`](docs/ATP-AGENT-TRUST-PASSPORT.md)
-Реализация: [`docs/AGENT-TRUST-PASSPORT-Z-AI.json`](docs/AGENT-TRUST-PASSPORT-Z-AI.json) (первый ATP в доме)
+Документация: [`docs/ATP-AGENT-TRUST-PASSPORT.md`](https://github.com/rtynbirf/.github/blob/main/docs/ATP-AGENT-TRUST-PASSPORT.md)
+Реализация: [`docs/AGENT-TRUST-PASSPORT-Z-AI.json`](https://github.com/rtynbirf/.github/blob/main/docs/AGENT-TRUST-PASSPORT-Z-AI.json) (первый ATP в доме)
 
 
 ---
