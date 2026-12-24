@@ -7,30 +7,30 @@
   "method_version": "pulse/v1.0",
   "beat_interval_hours": 6,
   "stale_threshold_hours": 12,
-  "generated_at": "2026-12-23T20:22:28Z",
-  "value": 6.46,
+  "generated_at": "2026-12-24T00:36:58Z",
+  "value": 1.59,
   "status": "LIVE",
   "chain_ok": true,
-  "measurements": 234,
-  "beats": 78,
+  "measurements": 237,
+  "beats": 79,
   "worlds": {
     "SKI": {
-      "utc": "2026-12-23T13:54:45Z",
+      "utc": "2026-12-23T23:01:42Z",
       "F": "16",
       "verdict": "SILENT"
     },
     "BCI": {
-      "utc": "2026-12-23T13:54:46Z",
+      "utc": "2026-12-23T23:01:42Z",
       "F": "0",
       "verdict": "SILENT"
     },
     "CHEM": {
-      "utc": "2026-12-23T13:54:47Z",
+      "utc": "2026-12-23T23:01:43Z",
       "F": "23",
       "verdict": "FORM"
     }
   },
-  "detail": "цепь сшита: 234 строк",
-  "last_beat_utc": "2026-12-23T13:54:47Z",
+  "detail": "цепь сшита: 237 строк",
+  "last_beat_utc": "2026-12-23T23:01:43Z",
   "resuscitation_needed": false
 }
