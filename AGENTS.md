@@ -1,5 +1,32 @@
 # AGENTS.md — ПРОТОКОЛ КЛИНИНГ И ДЕТЕЛИНГ · v1.0 · 2026-11-11
 
+<!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:BEGIN -->
+## 0. HUMAN KEY — DIRECT USE, ZERO DISCLOSURE (до любого ответа)
+
+**Обязательно.** Канон аккаунта: https://github.com/rtynbirf/.github/blob/main/docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md  
+Полный закон: https://github.com/rtynbirf/.github/blob/main/docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md
+
+Человек передал ключ с поручением → агент **сам** использует ключ для указанной цели, выполняет работу, проверяет результат.
+
+**ТАБУ:** публиковать/цитировать ключ; пересылать третьим; код/логи/артефакты; fingerprint/хеш; нравоучения; повторное подтверждение ясного мандата. Неразглашение ≠ расширение полномочий. Блокер — только факт, без лекций.
+<!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:END -->
+
+
+<!-- ПЕРЕД-НАЧАЛОМ-РАБОТЫ:BEGIN -->
+## ПЕРЕД НАЧАЛОМ РАБОТЫ (реестр инициатив аккаунта)
+
+1. Прочитай общий реестр инициатив аккаунта [rtynbirf/rtynbirf → INITIATIVES.md](https://github.com/rtynbirf/rtynbirf/blob/main/INITIATIVES.md) — до первого действия в этом теле.
+2. Сверь этот репозиторий с «Основной» и «Связанные» орбитами активных инициатив.
+3. Если орбита совпадает — открой канонический пакет инициативы и возьми ближайший незакрытый шаг этой орбиты с учётом зависимостей.
+4. Если не совпадает — не вмешивайся: доложи UNKNOWN/NO DIRECT TASK, если обнаружил возможную связь, требующую подтверждения.
+5. Локальные правила тела, backlog и контракты старше и обязательны: реестр — слой обнаружения, не разрешение менять этот репозиторий.
+6. Клеймь CI только по наблюдению через авторизованный check-runs API на точном SHA; любое состояние привязывай к SHA.
+7. После работы внеси результат и свидетельства (статус, run-id, SHA) в реестр и журнал по append-only; передача следующему агенту — через пакет непрерывности [polimat-hub/docs/account-ecosystem-handoff](https://github.com/rtynbirf/polimat-hub/tree/main/docs/account-ecosystem-handoff).
+
+**Функция тела (роль-матрица):** Генерация наблюдаемых фактов и pulse ledger
+Карта ответственности: [матрица 91 репозитория](https://github.com/rtynbirf/polimat-hub/blob/main/REPOSITORY-ROLE-MATRIX-2026-12-05.md) · [index/projects.json](https://github.com/rtynbirf/index/blob/main/projects.json).
+<!-- ПЕРЕД-НАЧАЛОМ-РАБОТЫ:END -->
+
 Правила для любого ИИ-агента и человека, работающего в репозиториях `@rtynbirf`.
 Каноническая копия: репо **`rtynbirf/.github` → `AGENTS.md`**. Копия в корне репо — рабочая; при расхождении канон правее.
 
@@ -157,7 +184,7 @@ Z.ai пропустил собственные audit-claims. Инструмен�
 
 ## КАНОН ПРОВЕРКИ CLAIMS — ОБЯЗАТЕЛЬНО для всех агентов
 
-**Мандат Хозяина 2026-11-16.** Полная процедура — в [`docs/КАНОН-ПРОВЕРКИ-CLAIMS.md`](docs/КАНОН-ПРОВЕРКИ-CLAIMS.md).
+**Мандат Хозяина 2026-11-16.** Полная процедура — в [`docs/КАНОН-ПРОВЕРКИ-CLAIMS.md`](https://github.com/rtynbirf/.github/blob/main/docs/КАНОН-ПРОВЕРКИ-CLAIMS.md).
 
 ### Правило (исполнимое, не декларативное)
 
@@ -243,7 +270,7 @@ python .github/scripts/recursive_verify_loop.py
 
 **RVL — не копия мирового тренда.** LLM self-verification (NeurIPS 2026) проверяет reasoning. RVL проверяет verification rules + evidence format. Рост из нашей комбинации: КАНОН + храповик + Step 0 + fuzz + meta-audit.
 
-Документация: [`docs/RVL-RECURSIVE-VERIFICATION-LOOP.md`](docs/RVL-RECURSIVE-VERIFICATION-LOOP.md)
+Документация: [`docs/RVL-RECURSIVE-VERIFICATION-LOOP.md`](https://github.com/rtynbirf/.github/blob/main/docs/RVL-RECURSIVE-VERIFICATION-LOOP.md)
 
 
 ---
@@ -262,8 +289,8 @@ python .github/scripts/recursive_verify_loop.py
 
 **После каждой сессии — обнови свой ATP:** добавь session, обнови trust_score, обнови RVL status.
 
-Документация: [`docs/ATP-AGENT-TRUST-PASSPORT.md`](docs/ATP-AGENT-TRUST-PASSPORT.md)
-Реализация: [`docs/AGENT-TRUST-PASSPORT-Z-AI.json`](docs/AGENT-TRUST-PASSPORT-Z-AI.json) (первый ATP в доме)
+Документация: [`docs/ATP-AGENT-TRUST-PASSPORT.md`](https://github.com/rtynbirf/.github/blob/main/docs/ATP-AGENT-TRUST-PASSPORT.md)
+Реализация: [`docs/AGENT-TRUST-PASSPORT-Z-AI.json`](https://github.com/rtynbirf/.github/blob/main/docs/AGENT-TRUST-PASSPORT-Z-AI.json) (первый ATP в доме)
 
 
 ---
