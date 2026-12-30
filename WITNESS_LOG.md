@@ -45,3 +45,17 @@
 | 27 | 2026-12-13T20:22:09Z | Z-AI/witness/v1.0 | STALE | 15.83 | 49 | ✓ | 91 | 18 | STALE_WITNESSED | 8a6d767b16c3 |
 | 28 | 2026-12-15T02:52:05Z | Z-AI/witness/v1.0 | STALE | 29.12 | 50 | ✓ | 91 | 18 | STALE_WITNESSED | e360a7e50796 |
 | 29 | 2026-12-16T01:33:08Z | Z-AI/witness/v1.0 | LIVE | 0.86 | 55 | ✓ | 91 | 18 | LIVE_WITNESSED | 9f6e6c0cb438 |
+| 30 | 2026-12-16T16:18:58Z | Z-AI/witness/v1.0 | LIVE | 7.68 | 56 | ✓ | 91 | 18 | LIVE_WITNESSED | 984af5d46a0c |
+| 31 | 2026-12-17T11:54:50Z | Z-AI/witness/v1.0 | LIVE | 5.96 | 60 | ✓ | 91 | 19 | LIVE_WITNESSED | 054e11597f8f |
+| 32 | 2026-12-18T11:37:04Z | Z-AI/witness/v1.0 | LIVE | 6.14 | 63 | ✓ | 91 | 19 | LIVE_WITNESSED | 331d8744f682 |
+| 33 | 2026-12-19T11:00:08Z | Z-AI/witness/v1.0 | LIVE | 5.69 | 66 | ✓ | 91 | 19 | LIVE_WITNESSED | 777e088c9612 |
+| 34 | 2026-12-20T11:09:03Z | Z-AI/witness/v1.0 | LIVE | 6.01 | 69 | ✓ | 91 | 19 | LIVE_WITNESSED | a11fdd1fb838 |
+| 35 | 2026-12-21T13:31:38Z | Z-AI/witness/v1.0 | LIVE | 7.76 | 72 | ✓ | 92 | 19 | LIVE_WITNESSED | 0dcbe911ef97 |
+| 36 | 2026-12-22T12:58:04Z | Z-AI/witness/v1.0 | STALE | 12.29 | 74 | ✓ | 92 | 19 | STALE_WITNESSED | 7316055857bf |
+| 37 | 2026-12-23T12:41:05Z | Z-AI/witness/v1.0 | LIVE | 6.58 | 77 | ✓ | 92 | 19 | LIVE_WITNESSED | 185ca7c6b0c0 |
+| 38 | 2026-12-24T12:47:19Z | Z-AI/witness/v1.0 | LIVE | 6.58 | 80 | ✓ | 92 | 19 | LIVE_WITNESSED | 27ddca8e28dd |
+| 39 | 2026-12-25T12:37:16Z | Z-AI/witness/v1.0 | LIVE | 6.46 | 83 | ✓ | 92 | 19 | LIVE_WITNESSED | 727be959e9e1 |
+| 40 | 2026-12-26T11:55:58Z | Z-AI/witness/v1.0 | LIVE | 5.95 | 86 | ✓ | 92 | 19 | LIVE_WITNESSED | 29e5825b544a |
+| 41 | 2026-12-27T12:04:53Z | Z-AI/witness/v1.0 | LIVE | 6.23 | 89 | ✓ | 93 | 19 | LIVE_WITNESSED | a8f4a76d13b2 |
+| 42 | 2026-12-28T14:50:46Z | Z-AI/witness/v1.0 | LIVE | 8.11 | 92 | ✓ | 94 | 19 | LIVE_WITNESSED | a57307c9d512 |
+| 43 | 2026-12-29T13:57:46Z | Z-AI/witness/v1.0 | LIVE | 6.72 | 94 | ✓ | 94 | 19 | LIVE_WITNESSED | f3ee56eb3bd1 |
